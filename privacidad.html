@@ -12,7 +12,8 @@
 id="política-de-tratamiento-de-datos-personales-y-privacidad-pagovoz">Política
 de Tratamiento de Datos Personales y Privacidad — PagoVoz</h1>
 <p><strong>Versión 1.8 — Vigente desde: 13 de noviembre de
-2026</strong></p>
+2026. Actualizada el 23 de diciembre de 2026 (asistente de ayuda y copia
+de seguridad completa)</strong></p>
 <h2 id="responsable-del-tratamiento">1. Responsable del tratamiento</h2>
 <ul>
 <li><strong>Responsable:</strong> Hilder Johan Restrepo Melendez</li>
@@ -59,6 +60,8 @@ están activados y sus horas), sin contraseñas, PIN, nombres de
 remitentes ni la llave de tu caja. Se usa solo para dar soporte y
 comprobar que un ajuste automático quedó aplicado.</p>
 <p>- Copia cifrada de tu configuración (desde la versión 1.9.56 de la app y 3.13.17 del programa para computador): si tienes un PIN propio, puedes guardar en nuestros servidores una copia de tu configuración (correo, contraseña de aplicación, llave de la caja, bancos y avisos por Telegram o WhatsApp) para cargarla al abrir PagoVox con el mismo correo en otro equipo. La copia se cifra en tu equipo con una llave que sale de tu PIN; nosotros solo guardamos texto cifrado y no podemos leerla. Para bajarla se necesita un código que enviamos al correo de tu licencia y tu PIN. Se conserva mientras exista tu licencia y se elimina cuando nos lo pidas.</p>
+<p>- Preguntas al asistente de ayuda: lo que escribes y lo que se te respondió, para mejorar la ayuda. Para contestar, la pregunta y los ajustes de la app (sin claves) se envían a un proveedor de inteligencia artificial. Desde la versión 1.9.84, tus ventas se suman en tu celular: esos montos y nombres no se envían.</p>
+<p><strong>Copia de seguridad completa (solo si tú la activas, desde la versión 1.9.84 de la app):</strong> guarda tus ajustes, tus pagos de los últimos 12 meses, tus correos y, si marcas esa opción, las claves de aplicación de esos correos y de tus avisos por Telegram o WhatsApp. Se cifra en tu celular con tu PIN y se vuelve a cifrar en nuestro servidor. Para restaurarla hacen falta un código enviado a tu correo y tu PIN, que no guardamos. Puedes apagarla y borrarla cuando quieras en Ajustes › Copia de seguridad.</p>
 <p>- Pagos guardados en gracia (desde la versión 1.9.55 de la app y 3.13.16 del programa para computador): si tu licencia vence, la app sigue guardando tus pagos y salidas por hasta 7 días, sin anunciarlos, para sincronizarlos cuando renueves. En la versión normal, los pagos recibidos se suben en silencio a nuestro servidor para que el computador los descargue al renovar; se eliminan a los 8 días. En la versión de Google Play estos datos se guardan solo en el celular.</p>
 <p>- Avisos que la app no pudo anunciar (desde la versión 1.9.40): cuando
 un aviso de tu banco no se anuncia (por ejemplo, porque la app no lo
@@ -83,8 +86,8 @@ configura y, si el cliente lo activa, los correos de pago de su Gmail.
 No controla ni accede a su cuenta bancaria. La contraseña de aplicación
 de Gmail, si el cliente la usa, se guarda en su celular (o en su
 computador) y no se envía a nuestros servidores, salvo cuando el cliente
-decide vincular sus dispositivos por código QR (ver el siguiente
-apartado).</p>
+decide guardarla en una copia cifrada o vincular sus dispositivos por
+código QR (ver el siguiente apartado).</p>
 <p><strong>Vincular el celular con el computador por código QR (desde la
 versión 1.9.45):</strong> si el cliente usa esta función opcional, la
 configuración que elija pasar (correo, contraseña de aplicación de
@@ -179,9 +182,14 @@ guardan</h2>
 <td>Celular y, en la versión normal, nube temporal</td>
 <td>Hasta 7 días de gracia; en la nube se borran a los 8 días</td>
 </tr>
+<tr class="even">
+<td>Copia de seguridad completa (cifrada)</td>
+<td>Base de datos en la nube</td>
+<td>Hasta que la apagues o pasen 3 meses sin licencia vigente; los pagos, los últimos 12 meses</td>
+</tr>
 <tr class="odd">
 <td>Pagos mostrados en la app</td>
-<td>Solo en el dispositivo del cliente</td>
+<td>En el dispositivo del cliente (y en la copia de seguridad, si la activa)</td>
 <td>Hasta que el cliente los borre o desinstale</td>
 </tr>
 </tbody>
@@ -193,7 +201,8 @@ transferencia internacional</h2>
 <p>Para prestar el servicio usamos proveedores que pueden almacenar
 datos fuera de Colombia: <strong>Supabase</strong> (base de datos),
 <strong>Render</strong> (servidor), <strong>Google</strong> (correo y
-asistencia automatizada), <strong>Telegram</strong> y
+asistencia automatizada), <strong>Anthropic</strong> (asistente de
+ayuda), <strong>Telegram</strong> y
 <strong>Meta/WhatsApp</strong> (mensajería). Estos proveedores actúan
 como encargados y aplican sus propias medidas de seguridad. Al aceptar,
 el cliente autoriza esta transmisión y transferencia internacional.</p>
