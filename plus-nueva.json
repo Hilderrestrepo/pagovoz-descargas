@@ -1,12 +1,13 @@
 {
   "activo": true,
-  "version_code": 163,
-  "version_name": "1.9.93",
+  "version_code": 164,
+  "version_name": "1.9.94",
   "min_code": 0,
   "notas": "",
-  "url": "https://raw.githubusercontent.com/Hilderrestrepo/pagovoz-descargas/af5d481aa9ed168197cfb7b39410fe5ddc0e852a/PagoVox-Plus-nueva-1.9.93.apk",
+  "url": "https://raw.githubusercontent.com/Hilderrestrepo/pagovoz-descargas/24cfbbbbae7f79dd7b7c0eaf17926e27a6611599/PagoVox-Plus-nueva-1.9.94.apk",
   "malas": [],
   "estable_code": 0,
   "estable_name": "",
-  "estable_url": ""
+  "estable_url": "",
+  "paso_obligatorio": true
 }
